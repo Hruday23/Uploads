@@ -73,6 +73,43 @@
           "slot_reason": "Third slot targeting the early evening transition into Saturday night relaxation and higher YouTube consumption."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-05",
+      "weekday": "Saturday",
+      "day_strategy_justification": "Since today is Saturday, gaming traffic follows a distinct weekend pattern with high engagement throughout the afternoon and evening as viewers have leisure time, unlike the rushed morning commutes or structured work hours of a Monday. Peak gaming activity happens during the post-dinner window. All selected times are at least 30 minutes after the current time of 18:45 IST and are separated by more than 90 minutes.",
+      "videos": [
+        {
+          "drive_file_id": "1ktfvbmpAXWdd5mTmknoLg5sGqp0CF4Ex",
+          "filename": "Copy of Copy of 1 (1).mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "RGWsIUzy7FI",
+          "title": "Trevor Philips ki Khatarnak Airstripe Mission!",
+          "scheduled_time_ist": "19:30",
+          "publish_at_utc": "2026-12-05T14:00:00Z",
+          "slot_reason": "Captures the early Saturday evening peak as users relax after dinner and check social media feeds."
+        },
+        {
+          "drive_file_id": "1Fbi9k4Z7XfFUXl5IJ5VntKIeL3amBeAd",
+          "filename": "Copy of Copy of 1(1) (1).mp4",
+          "detected_game": "GTA SAN ANDREAS",
+          "youtube_video_id": "zlbQ7IZNyhk",
+          "title": "Epic Motorcycle stunt and Minigun chaos in San Andreas!",
+          "scheduled_time_ist": "21:15",
+          "publish_at_utc": "2026-12-05T15:45:00Z",
+          "slot_reason": "Hits the prime-time Saturday night gaming audience when engagement for GTA content is exceptionally high."
+        },
+        {
+          "drive_file_id": "1oqSVkGK1BNFLwGP9DKwdJGP-5ZMEQxDQ",
+          "filename": "Copy of Copy of 1(1).mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "0LwrMOU2_0o",
+          "title": "Trevor's Wild Airstrip Mission in GTA V!",
+          "scheduled_time_ist": "22:45",
+          "publish_at_utc": "2026-12-05T17:15:00Z",
+          "slot_reason": "Engages late-night weekend scrollers right before the 23:30 cutoff when leisure browsing peaks."
+        }
+      ]
     }
   ]
 }
