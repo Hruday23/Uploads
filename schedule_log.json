@@ -36,6 +36,43 @@
           "slot_reason": "Leverages the prime Saturday evening slot just before dinner plans, capturing peak leisure-time viewers looking for quick gaming content."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-05",
+      "weekday": "Saturday",
+      "day_strategy_justification": "Since today is Saturday, audiences have flexible daytime schedules without standard Monday work or commute constraints. Gaming content performs exceptionally well during weekend mid-mornings, mid-afternoons, and relaxed prime-time hours when viewers have maximum leisure time.",
+      "videos": [
+        {
+          "drive_file_id": "1ePt0kuimZnYf5su9V4M3e5zXMmPjZ9sY",
+          "filename": "Copy of Copy of 10.mp4",
+          "detected_game": "GTA SAN ANDREAS",
+          "youtube_video_id": "evphN7m4fKo",
+          "title": "CJ's Crazy Plane Escape in San Andreas!",
+          "scheduled_time_ist": "12:30",
+          "publish_at_utc": "2026-12-05T07:00:00Z",
+          "slot_reason": "First Saturday slot capitalizing on the late morning and early afternoon leisure traffic as users check their phones after waking up."
+        },
+        {
+          "drive_file_id": "1k9xpSn11xDx1xHoQUJ5lLl-fJnCGq0f_",
+          "filename": "Copy of Copy of 100.mp4",
+          "detected_game": "MIXED GTA",
+          "youtube_video_id": "oR_zxuIi6lM",
+          "title": "Evolution of Tanks in GTA Games!",
+          "scheduled_time_ist": "15:00",
+          "publish_at_utc": "2026-12-05T09:30:00Z",
+          "slot_reason": "Second Saturday slot hitting the peak afternoon lull when users are resting or consuming entertainment at home."
+        },
+        {
+          "drive_file_id": "1vwuZtnalEWmi59bufATOCAVOt3xzApVq",
+          "filename": "Copy of Copy of 100.mp4",
+          "detected_game": "MIXED GTA",
+          "youtube_video_id": "WbUbGy-MpkM",
+          "title": "Evolution of Tanks in GTA Games!",
+          "scheduled_time_ist": "18:00",
+          "publish_at_utc": "2026-12-05T12:30:00Z",
+          "slot_reason": "Third slot targeting the early evening transition into Saturday night relaxation and higher YouTube consumption."
+        }
+      ]
     }
   ]
 }
