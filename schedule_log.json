@@ -1,3 +1,41 @@
-﻿{
-  "runs": []
+{
+  "runs": [
+    {
+      "date_ist": "2026-12-05",
+      "weekday": "Saturday",
+      "day_strategy_justification": "Today is Saturday, which means typical weekday work and school constraints are absent, resulting in higher gaming content consumption throughout the afternoon and evening. Unlike Mondays, where traffic spikes during post-work hours or late-night scrolling, Saturday engagement builds steadily from midday, peaks during the late afternoon as viewers unwind, and remains strong well into the night. We have spaced the three GTA Shorts across peak weekend leisure windows to maximize algorithmic pickup.",
+      "videos": [
+        {
+          "drive_file_id": "1ImSGMeV5o3W7LgA5UkSac77A2TkTjxdZ",
+          "filename": "Copy of Copy of 1.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "b_Tf58FeF_Q",
+          "title": "Trevor Philips Joins Ron in Lethal Airstrip Ambush!",
+          "scheduled_time_ist": "13:00",
+          "publish_at_utc": "2026-12-05T07:30:00Z",
+          "slot_reason": "Captures the early Saturday afternoon audience as viewers finish lunch and start browsing social media for entertainment."
+        },
+        {
+          "drive_file_id": "1nXRX-_ZuMJyFluXk2ffCt2GFTSRO83rw",
+          "filename": "Copy of Copy of 1.mp4",
+          "detected_game": "GTA SAN ANDREAS",
+          "youtube_video_id": "13xhLtBWOzs",
+          "title": "Insane Motorcycle Stunt & Minigun Chaos!",
+          "scheduled_time_ist": "16:00",
+          "publish_at_utc": "2026-12-05T10:30:00Z",
+          "slot_reason": "Hits the mid-afternoon gaming surge when engagement for gameplay clips and entertainment shorts typically reaches high volume."
+        },
+        {
+          "drive_file_id": "1INGWurkVwd-3PIjyfJnMoSccggFmtFIC",
+          "filename": "Copy of Copy of 10.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "1idubRN7mEk",
+          "title": "Michael Then Vs Now Transformation in GTA 5!",
+          "scheduled_time_ist": "19:00",
+          "publish_at_utc": "2026-12-05T13:30:00Z",
+          "slot_reason": "Leverages the prime Saturday evening slot just before dinner plans, capturing peak leisure-time viewers looking for quick gaming content."
+        }
+      ]
+    }
+  ]
 }

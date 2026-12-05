@@ -1,4 +1,4 @@
-﻿import json
+import json
 import os
 import tempfile
 import time
@@ -89,7 +89,7 @@ def normalize_game_key(raw_game: str) -> str:
 
 def load_json(path: Path, default: dict) -> dict:
     if path.exists():
-        return json.loads(path.read_text(encoding="utf-8"))
+        return json.loads(path.read_text(encoding="utf-8-sig"))
     return default
 
 
@@ -255,24 +255,44 @@ def analyze_video_with_gemini(client: genai.Client, video_path: Path, filename: 
             "- 'hashtags': Up to 4 scene-specific hashtags starting with '#'"
         )
 
-        response = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
-            contents=[uploaded, prompt],
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                response_schema={
-                    "type": "OBJECT",
-                    "properties": {
-                        "detected_game": {"type": "STRING"},
-                        "title": {"type": "STRING"},
-                        "description": {"type": "STRING"},
-                        "tags": {"type": "ARRAY", "items": {"type": "STRING"}},
-                        "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}},
-                    },
-                    "required": ["detected_game", "title", "description", "tags", "hashtags"],
-                },
-            ),
-        )
+        models_to_try = ["gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-3.5-flash"]
+        response = None
+        last_err = None
+        for model_name in models_to_try:
+            for attempt in range(4):
+                try:
+                    response = client.models.generate_content(
+                        model=model_name,
+                        contents=[uploaded, prompt],
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            response_schema={
+                                "type": "OBJECT",
+                                "properties": {
+                                    "detected_game": {"type": "STRING"},
+                                    "title": {"type": "STRING"},
+                                    "description": {"type": "STRING"},
+                                    "tags": {"type": "ARRAY", "items": {"type": "STRING"}},
+                                    "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}},
+                                },
+                                "required": ["detected_game", "title", "description", "tags", "hashtags"],
+                            },
+                        ),
+                    )
+                    break
+                except Exception as exc:
+                    last_err = exc
+                    msg = str(exc)
+                    if ("503" in msg or "UNAVAILABLE" in msg or "429" in msg or "RESOURCE_EXHAUSTED" in msg) and attempt < 3:
+                        wait_sec = 5 * (2 ** attempt)
+                        print(f"Model {model_name} busy ({attempt + 1}/4); retrying in {wait_sec}s...")
+                        time.sleep(wait_sec)
+                        continue
+                    break
+            if response is not None:
+                break
+        if response is None:
+            raise last_err
         data = json.loads(response.text)
     finally:
         try:
@@ -398,3 +418,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
