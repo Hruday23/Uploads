@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+.env
+client_secrets.json
+gdrive-sa.json
+yt_token.json
