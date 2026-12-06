@@ -134,6 +134,43 @@
       "weekday": "Sunday",
       "day_strategy_justification": "Today is Sunday, a weekend day characterized by sustained high engagement throughout the afternoon and evening as audiences have leisure time, unlike the rushed morning commutes or structured work hours of weekdays like Monday.",
       "videos": []
+    },
+    {
+      "date_ist": "2026-12-06",
+      "weekday": "Sunday",
+      "day_strategy_justification": "Since today is Sunday, the daily routine differs significantly from weekdays like Monday. Sunday traffic typically features relaxed morning browsing starting later in the morning, a peak afternoon gaming surge as users unwind during leisure hours, and a strong late-evening engagement window before the upcoming work week begins. Weekday routines are constrained by school, work commutes, and strict night schedules, whereas Sundays allow for flexible, extended viewing sessions.",
+      "videos": [
+        {
+          "drive_file_id": "1Vo0vt9R_CK5ISDHcLDWJMz9rrrMqymkT",
+          "filename": "Copy of clip002_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "g72l9tRZJOU",
+          "title": "GTA 6 Gameplay #02 - Vice City Ki Pehli Jhalak!",
+          "scheduled_time_ist": "14:30",
+          "publish_at_utc": "2026-12-06T09:00:00Z",
+          "slot_reason": "Captures the early afternoon Sunday leisure window when users are relaxing after lunch and browsing YouTube Shorts."
+        },
+        {
+          "drive_file_id": "1Sel5ORQ4i0JRStsmaXw_OW0pXtozrXUu",
+          "filename": "Copy of clip003_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "rJKijRCuOa8",
+          "title": "GTA 6 Gameplay Episode 03 - Police Caught Them Stealing!",
+          "scheduled_time_ist": "17:00",
+          "publish_at_utc": "2026-12-06T11:30:00Z",
+          "slot_reason": "Targets the late afternoon peak traffic time on Sundays as users spend free time indoors before evening plans."
+        },
+        {
+          "drive_file_id": "1jmxC61VC-B1N-DdmGp3C4tkWRC7lOhJE",
+          "filename": "Copy of clip004_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "7vtMb6OG5kM",
+          "title": "GTA 6 Gameplay Ep 4 | Crazy Police Fight",
+          "scheduled_time_ist": "20:00",
+          "publish_at_utc": "2026-12-06T14:30:00Z",
+          "slot_reason": "Capitalizes on prime-time Sunday night engagement when audiences are winding down and heavily consuming short-form gaming content."
+        }
+      ]
     }
   ]
 }
