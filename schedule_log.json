@@ -116,6 +116,12 @@
       "weekday": "Sunday",
       "day_strategy_justification": "Since today is Sunday, the daily routine differs significantly from standard Monday work and commute cycles. Instead of morning commute rushes and evening post-work wind-downs, Sunday audiences experience relaxed late mornings, extended afternoon leisure browsing, and peak entertainment consumption during Sunday night prime time before the new work week begins. The selected slots capitalize on these distinct weekend viewing patterns.",
       "videos": []
+    },
+    {
+      "date_ist": "2026-12-06",
+      "weekday": "Sunday",
+      "day_strategy_justification": "Today is Sunday, meaning audiences have flexible morning schedules, peak gaming engagement during afternoon leisure hours, and extended late-night viewing sessions before the Monday workweek starts. This differs from Monday schedules where traffic is heavily dictated by morning commutes, school/work hours, and much earlier bedtime routines.",
+      "videos": []
     }
   ]
 }
