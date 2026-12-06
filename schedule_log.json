@@ -110,6 +110,12 @@
           "slot_reason": "Engages late-night weekend scrollers right before the 23:30 cutoff when leisure browsing peaks."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-06",
+      "weekday": "Sunday",
+      "day_strategy_justification": "Since today is Sunday, the daily routine differs significantly from standard Monday work and commute cycles. Instead of morning commute rushes and evening post-work wind-downs, Sunday audiences experience relaxed late mornings, extended afternoon leisure browsing, and peak entertainment consumption during Sunday night prime time before the new work week begins. The selected slots capitalize on these distinct weekend viewing patterns.",
+      "videos": []
     }
   ]
 }
