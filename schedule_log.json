@@ -122,6 +122,12 @@
       "weekday": "Sunday",
       "day_strategy_justification": "Today is Sunday, meaning audiences have flexible morning schedules, peak gaming engagement during afternoon leisure hours, and extended late-night viewing sessions before the Monday workweek starts. This differs from Monday schedules where traffic is heavily dictated by morning commutes, school/work hours, and much earlier bedtime routines.",
       "videos": []
+    },
+    {
+      "date_ist": "2026-12-06",
+      "weekday": "Sunday",
+      "day_strategy_justification": "Since today is Sunday, the daily routine differs significantly from standard Monday work and commute patterns. Sunday audience traffic for gaming content usually peaks during mid-day leisure hours, late afternoon relaxation, and prime-time evening hours before the Monday reset. Unlike weekdays which see heavy spikes during morning commutes (08:00-10:00) and post-work evening hours (18:00-21:00), Sunday viewers are active across a broader afternoon window with sustained engagement into the night. Therefore, spacing the three GTA shorts across afternoon and evening peaks maximizes visibility.",
+      "videos": []
     }
   ]
 }
