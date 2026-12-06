@@ -390,8 +390,13 @@ def main() -> None:
             print(f"Detected: {metadata['detected_game']} | Title: {metadata['title']}")
 
             print(f"Scheduling on YouTube for {slot['publish_at_utc']}...")
-            yt_video_id = schedule_on_youtube(youtube_service, local_video, metadata, slot["publish_at_utc"])
-
+            try:
+                yt_video_id = schedule_on_youtube(youtube_service, local_video, metadata, slot["publish_at_utc"])
+            except Exception as exc:
+                if 'uploadLimitExceeded' in str(exc):
+                    print('YouTube channel rolling 24h upload limit reached; saving progress so far and stopping cleanly.')
+                    break
+                raise
             posted_set.add(file_id)
             state["posted_file_ids"] = list(posted_set)
             save_json(STATE_FILE, state)
