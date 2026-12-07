@@ -208,6 +208,43 @@
           "slot_reason": "Engages the late-night scrolling audience winding down before sleep, a time when gaming shorts perform exceptionally well."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-07",
+      "weekday": "Monday",
+      "day_strategy_justification": "Monday traffic patterns in IST show a distinct post-work and evening surge as audiences unwind from the start of the workweek, making late afternoon and evening hours ideal for high-engagement gaming content like GTA Shorts.",
+      "videos": [
+        {
+          "drive_file_id": "1CNfRafNdCiCt_ocex2UxP6k7z8F6AwiH",
+          "filename": "Copy of clip008_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "xjNIe-UiAeg",
+          "title": "GTA 6 Gameplay Reactions & Trailer Breakdown! #08",
+          "scheduled_time_ist": "13:00",
+          "publish_at_utc": "2026-12-07T07:30:00Z",
+          "slot_reason": "Captures the early afternoon lunch break traffic spike for young gamers and office workers."
+        },
+        {
+          "drive_file_id": "15Flrptu_riDw21ggXTID1UWBt-TVLJBP",
+          "filename": "Copy of clip009_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "yg7Dt90N-xI",
+          "title": "GTA 6 Gameplay Part 09: Lucia's Diner Scene!",
+          "scheduled_time_ist": "17:00",
+          "publish_at_utc": "2026-12-07T11:30:00Z",
+          "slot_reason": "Hits the peak evening commute and post-work relaxation window when mobile consumption is highest."
+        },
+        {
+          "drive_file_id": "1oAygrWv5AvzYuvc6kvn2QvIoUQsyuAA2",
+          "filename": "Copy of clip010_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "J0HkZo1WMNM",
+          "title": "GTA 6 Gameplay Episode 10: Lucia in Prison Prologue",
+          "scheduled_time_ist": "20:00",
+          "publish_at_utc": "2026-12-07T14:30:00Z",
+          "slot_reason": "Targets prime-time leisure viewing right after dinner when engagement rates for gaming content peak."
+        }
+      ]
     }
   ]
 }
