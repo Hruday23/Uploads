@@ -245,6 +245,43 @@
           "slot_reason": "Targets prime-time leisure viewing right after dinner when engagement rates for gaming content peak."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-07",
+      "weekday": "Monday",
+      "day_strategy_justification": "Monday traffic patterns in IST feature a busy morning commute, followed by steady work hours and a prominent evening recovery spike starting around 18:00 IST as people unwind. Gaming content performs best during late afternoon lulls and evening relaxation hours, avoiding early morning and mid-work hours.",
+      "videos": [
+        {
+          "drive_file_id": "1gtBMLDYzemAiucJXQpo0VaKDPsgC_qTF",
+          "filename": "Copy of clip011_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "0UTkaTh0ZQo",
+          "title": "GTA 6 Female Prison Gameplay!",
+          "scheduled_time_ist": "15:00",
+          "publish_at_utc": "2026-12-07T09:30:00Z",
+          "slot_reason": "Captures the mid-afternoon school and office break window when viewers check phones for quick entertainment."
+        },
+        {
+          "drive_file_id": "1mDGfuT4YIviVTnQxLa9z9PEytOwoxEs-",
+          "filename": "Copy of clip012_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "UUo4xrFRu0s",
+          "title": "Techno Gamerz: GTA 6 Gameplay #12",
+          "scheduled_time_ist": "18:00",
+          "publish_at_utc": "2026-12-07T12:30:00Z",
+          "slot_reason": "Hits the start of the primary evening commute and post-work relaxation rush, maximizing early evening engagement."
+        },
+        {
+          "drive_file_id": "1aadKE83PXaM3MIZEv9kPB5LYfwuVdnWX",
+          "filename": "Copy of clip013_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "cVeNXvuMexE",
+          "title": "Techno Gamerz: GTA 6 Gameplay #13",
+          "scheduled_time_ist": "21:00",
+          "publish_at_utc": "2026-12-07T15:30:00Z",
+          "slot_reason": "Targets the late-night prime time entertainment viewing block when users settle down for longer scrolling sessions before bed."
+        }
+      ]
     }
   ]
 }
