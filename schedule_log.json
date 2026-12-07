@@ -171,6 +171,43 @@
           "slot_reason": "Capitalizes on prime-time Sunday night engagement when audiences are winding down and heavily consuming short-form gaming content."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-07",
+      "weekday": "Monday",
+      "day_strategy_justification": "Monday traffic patterns in IST show a distinct post-weekend recovery. Users check phones during morning commutes (though mostly occupied), experience high distraction during work hours, but see a sharp surge in relaxation and scrolling during the late afternoon wind-down (around 16:30 IST), post-dinner leisure (around 19:30 IST), and late-night gaming sessions (around 22:00 IST). Since gaming content thrives on engagement during these downtime windows, spreading the three clips across these peaks maximizes visibility.",
+      "videos": [
+        {
+          "drive_file_id": "1MRW6EfnaRKjmrLt9TcSCjvInyQ1PJnX0",
+          "filename": "Copy of clip005_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "Uu1YrmPsfjo",
+          "title": "GTA 6 Gameplay Reactions & Cutscenes Part 5",
+          "scheduled_time_ist": "16:30",
+          "publish_at_utc": "2026-12-07T11:00:00Z",
+          "slot_reason": "Captures the late afternoon commute and post-work or post-school wind-down traffic as users check social media for quick entertainment."
+        },
+        {
+          "drive_file_id": "1fsPVV_406NZ2BcuH31IblZbpgR_k-jHt",
+          "filename": "Copy of clip006_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "2QldPmS1B1A",
+          "title": "GTA 6 Story & Characters Explained! \ud83e\udd2f #06",
+          "scheduled_time_ist": "19:30",
+          "publish_at_utc": "2026-12-07T14:00:00Z",
+          "slot_reason": "Targets the prime evening engagement window right after dinner when gaming content consumption reaches its daily peak."
+        },
+        {
+          "drive_file_id": "1pbmDgpnoTEwcIQi5YlkLyOtweBP2scNd",
+          "filename": "Copy of clip007_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "1o5zXpjYp-w",
+          "title": "Techno Gamerz GTA 6 Gameplay #07",
+          "scheduled_time_ist": "22:00",
+          "publish_at_utc": "2026-12-07T16:30:00Z",
+          "slot_reason": "Engages the late-night scrolling audience winding down before sleep, a time when gaming shorts perform exceptionally well."
+        }
+      ]
     }
   ]
 }
