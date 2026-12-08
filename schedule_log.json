@@ -282,6 +282,43 @@
           "slot_reason": "Targets the late-night prime time entertainment viewing block when users settle down for longer scrolling sessions before bed."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-08",
+      "weekday": "Tuesday",
+      "day_strategy_justification": "Since today is Tuesday, the schedule aligns with mid-week digital consumption habits in India. Unlike weekend peaks where gaming content thrives all day or Mondays which involve a sluggish work-transition phase, Tuesday represents a stable routine. Evening commute hours and post-dinner relaxations see the highest spikes in YouTube Shorts engagement for gaming audiences.",
+      "videos": [
+        {
+          "drive_file_id": "1qrKTCz04yHEirjTBbmlecjtWnuVWBiYM",
+          "filename": "Copy of clip014_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "mlsv4v0pGNs",
+          "title": "GTA 6 Gameplay #14 - Prison Escort Mission",
+          "scheduled_time_ist": "13:00",
+          "publish_at_utc": "2026-12-08T07:30:00Z",
+          "slot_reason": "Captures the mid-day lunch break audience checking their feeds for quick gaming entertainment."
+        },
+        {
+          "drive_file_id": "1LI6T2hCQFoC_KN18_wWBCGVaybi4g6De",
+          "filename": "Copy of clip015_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "Qg1chmfPPtI",
+          "title": "Lucia in Jail?! GTA 6 Gameplay #15",
+          "scheduled_time_ist": "17:30",
+          "publish_at_utc": "2026-12-08T12:00:00Z",
+          "slot_reason": "Targets the evening commute home and the wind-down period after standard office or college hours."
+        },
+        {
+          "drive_file_id": "1u_tNMTX3wZk3F4xQ_-w6MYUzty09XE0q",
+          "filename": "Copy of clip016_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "RYaLR7yCT0I",
+          "title": "GTA 6 Gameplay Ep 16: Lucia's Prison Parole Talk",
+          "scheduled_time_ist": "20:00",
+          "publish_at_utc": "2026-12-08T14:30:00Z",
+          "slot_reason": "Hits the prime-time slot right after dinner when engagement rates for gaming shorts peak significantly."
+        }
+      ]
     }
   ]
 }
