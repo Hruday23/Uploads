@@ -319,6 +319,43 @@
           "slot_reason": "Hits the prime-time slot right after dinner when engagement rates for gaming shorts peak significantly."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-08",
+      "weekday": "Tuesday",
+      "day_strategy_justification": "Tuesday represents mid-week stability where audience attention spans during commute hours are steadier compared to chaotic Mondays, and gaming content performs well during evening relaxation windows between 18:00 and 22:00 IST.",
+      "videos": [
+        {
+          "drive_file_id": "1fByXpIav25nEBJZdTcQxb1nKKqO1yGmZ",
+          "filename": "Copy of clip017_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "sAa6vEmlpJI",
+          "title": "GTA 6 Gameplay: Cafe Robbery Gone Wild!",
+          "scheduled_time_ist": "17:30",
+          "publish_at_utc": "2026-12-08T12:00:00Z",
+          "slot_reason": "First slot positioned 57 minutes after current time to catch early evening scrollers returning from work or school."
+        },
+        {
+          "drive_file_id": "1JGrkLWoHi6xjFNTBAhUBT6EYFEp6sXbt",
+          "filename": "Copy of clip018_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "ijiV3cmGa2c",
+          "title": "GTA 6 Gameplay #18: Bank Robbery Mission!",
+          "scheduled_time_ist": "19:15",
+          "publish_at_utc": "2026-12-08T13:45:00Z",
+          "slot_reason": "Second slot placed exactly 105 minutes later, hitting the peak prime-time engagement window for gaming content."
+        },
+        {
+          "drive_file_id": "1hsXhK0HPgGT8qz8BnYtnSWgSVcIq_CqD",
+          "filename": "Copy of clip019_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "FFocFWnKEV8",
+          "title": "GTA 6 Store Robbery Gone Wrong! \ud83d\ude31",
+          "scheduled_time_ist": "21:00",
+          "publish_at_utc": "2026-12-08T15:30:00Z",
+          "slot_reason": "Third slot spaced 105 minutes after the second, capturing late-evening relaxed viewers before bedtime."
+        }
+      ]
     }
   ]
 }
