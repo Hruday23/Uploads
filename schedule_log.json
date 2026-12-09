@@ -356,6 +356,43 @@
           "slot_reason": "Third slot spaced 105 minutes after the second, capturing late-evening relaxed viewers before bedtime."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-09",
+      "weekday": "Wednesday",
+      "day_strategy_justification": "Wednesday falls in the middle of the work week where daily routines are stable compared to frantic Mondays or relaxed weekends. Gaming content performs exceptionally well during mid-week evening relaxation windows when audiences take breaks after school or office hours. Scheduling three slots starting from late afternoon ensures maximum engagement as viewers unwind, avoiding late-night drops while keeping clips well-spaced to prevent audience saturation.",
+      "videos": [
+        {
+          "drive_file_id": "1gNswYNix25id60Oef9sniYJ3nOimoHRq",
+          "filename": "Copy of clip020_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "3Pu6Np8eIQI",
+          "title": "GTA 6 Gameplay Episode 20: Police Chase Fail!",
+          "scheduled_time_ist": "16:00",
+          "publish_at_utc": "2026-12-09T10:30:00Z",
+          "slot_reason": "Captures the post-school and early evening commute crowd as people check their phones to unwind on Wednesday."
+        },
+        {
+          "drive_file_id": "1bK0sSAhL-jqGwH5UkTqR2dEJcgL7rS4C",
+          "filename": "Copy of clip021_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "tk6Va1TVm6s",
+          "title": "Police arrest Lucia in GTA 6 Gameplay #21",
+          "scheduled_time_ist": "18:00",
+          "publish_at_utc": "2026-12-09T12:30:00Z",
+          "slot_reason": "Hits the peak evening leisure window right after people return home from work or college."
+        },
+        {
+          "drive_file_id": "1dURdr_C_RTRKHeFmy0Hj1Pq4cQ4Mq8jY",
+          "filename": "Copy of clip022_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "q8lfQFb6Kl0",
+          "title": "GTA 6 Ki Yeh Scene Pehli Baar Dekh Raha Hoon! \ud83e\udd2f",
+          "scheduled_time_ist": "20:00",
+          "publish_at_utc": "2026-12-09T14:30:00Z",
+          "slot_reason": "Targets prime-time post-dinner scrolling when active entertainment consumption is at its highest mid-week."
+        }
+      ]
     }
   ]
 }
