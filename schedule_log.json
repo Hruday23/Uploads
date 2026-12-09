@@ -430,6 +430,43 @@
           "slot_reason": "Engages late-night scrollers and night-owls looking for quick gaming entertainment before sleep."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-09",
+      "weekday": "Wednesday",
+      "day_strategy_justification": "Wednesday falls in the middle of the workweek, where audiences typically look for mid-evening entertainment after finishing office or college tasks. Unlike weekends with scattered daytime traffic or Mondays marked by high professional stress and early evening fatigue, Wednesday evenings show a steady rise in mobile engagement as viewers unwind around dinner time. Scheduling these three GTA shorts between 18:00 and 21:30 captures peak post-work relaxation windows while ensuring enough spacing to avoid audience fatigue.",
+      "videos": [
+        {
+          "drive_file_id": "1x0yW6AgjoDh9Kgc-VnNGmYVMhAQv3qpo",
+          "filename": "Copy of clip026_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "UzEEDQwwfXA",
+          "title": "GTA 6 Gameplay: Chasing Plane & Collecting Packages in Boat!",
+          "scheduled_time_ist": "18:00",
+          "publish_at_utc": "2026-12-09T12:30:00Z",
+          "slot_reason": "Captures the early evening commuter and post-work relaxation wave as people head home."
+        },
+        {
+          "drive_file_id": "1nz8utJPvri4BGWx2_yQ32TS6EBo02QBL",
+          "filename": "Copy of clip027_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "uEHkHCAyC4c",
+          "title": "GTA 5 Boat Chase Mission Gameplay #27",
+          "scheduled_time_ist": "19:45",
+          "publish_at_utc": "2026-12-09T14:15:00Z",
+          "slot_reason": "Hits the prime-time slot right after dinner when mobile usage spikes for short-form entertainment."
+        },
+        {
+          "drive_file_id": "1alKuyRKI5uzg0d0Dot0BDK25nQ0BXcLL",
+          "filename": "Copy of clip028_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "_X68aYiaXCY",
+          "title": "Techno Gamerz GTA 6 Gameplay #28",
+          "scheduled_time_ist": "21:30",
+          "publish_at_utc": "2026-12-09T16:00:00Z",
+          "slot_reason": "Engages late-night scrollers winding down before bed, capitalizing on mid-week nocturnal habits."
+        }
+      ]
     }
   ]
 }
