@@ -393,6 +393,43 @@
           "slot_reason": "Targets prime-time post-dinner scrolling when active entertainment consumption is at its highest mid-week."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-09",
+      "weekday": "Wednesday",
+      "day_strategy_justification": "Since today is Wednesday, audience engagement follows a mid-week rhythm. Unlike Mondays which are heavy with back-to-work stress and commuting troughs, or weekends which have sprawling daytime viewership, Wednesdays see stable evening peaks as students and young professionals unwind after work or college. Gaming content performs exceptionally well in the post-dinner window between 19:30 and 22:30 IST when users actively scroll for entertainment before winding down.",
+      "videos": [
+        {
+          "drive_file_id": "1cIVd-JTC-iageMe9-NbfaP20Pv3sMN3F",
+          "filename": "Copy of clip023_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "uYGw9t36u0k",
+          "title": "GTA 6 Gameplay Ep.23 - Lucia's Parole Meeting",
+          "scheduled_time_ist": "18:00",
+          "publish_at_utc": "2026-12-09T12:30:00Z",
+          "slot_reason": "Captures the early evening commute and post-work relaxation window as people check their phones heading home."
+        },
+        {
+          "drive_file_id": "14btRNQr4CvhdPolRn-KkK2wP2X1VaPUJ",
+          "filename": "Copy of clip024_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "raahDl5ptg4",
+          "title": "GTA 6 Gameplay: Duni's Epic Plane Stunt!",
+          "scheduled_time_ist": "20:00",
+          "publish_at_utc": "2026-12-09T14:30:00Z",
+          "slot_reason": "Targets the prime-time post-dinner relaxation hour when short-form video consumption peaks on Wednesdays."
+        },
+        {
+          "drive_file_id": "1ZEaAZr_2eLYihhELEAMdBwUCzacKPRI2",
+          "filename": "Copy of clip025_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "cwRnOuUGW2w",
+          "title": "GTA 6 Gameplay First Mission! Boat Chase & Package Loot! \ud83d\udea4\ud83d\udd25",
+          "scheduled_time_ist": "22:00",
+          "publish_at_utc": "2026-12-09T16:30:00Z",
+          "slot_reason": "Engages late-night scrollers and night-owls looking for quick gaming entertainment before sleep."
+        }
+      ]
     }
   ]
 }
