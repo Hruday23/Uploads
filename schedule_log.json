@@ -467,6 +467,43 @@
           "slot_reason": "Engages late-night scrollers winding down before bed, capitalizing on mid-week nocturnal habits."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-10",
+      "weekday": "Thursday",
+      "day_strategy_justification": "Today is Thursday, sitting in the heart of the Indian work and college week. Unlike weekends which see broad afternoon traffic or Mondays which have sluggish morning recoveries, Thursday evenings experience high engagement as audiences seek early entertainment and stress relief ahead of the impending weekend. Scheduling three Grand Theft Auto shorts across late afternoon and evening peaks ensures we capture viewers during their post-work commute and prime relaxation hours.",
+      "videos": [
+        {
+          "drive_file_id": "1uOFPBPIfPNSqQzrZ93mcZiUy1h80JX5V",
+          "filename": "Copy of clip029_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "q3tw8zy6mCk",
+          "title": "Techno Gamerz: GTA 6 Gameplay #29",
+          "scheduled_time_ist": "16:30",
+          "publish_at_utc": "2026-12-10T11:00:00Z",
+          "slot_reason": "Captures the early evening mobile browsing surge as users begin their evening commutes and wrap up late-afternoon tasks."
+        },
+        {
+          "drive_file_id": "19ARnlTWqZXmX9tT7rrLRahgeFOSkMHuZ",
+          "filename": "Copy of clip030_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "TE-pqtcsKbo",
+          "title": "GTA 6 Gameplay Part 30 | Boat Delivery & Alligators!",
+          "scheduled_time_ist": "18:30",
+          "publish_at_utc": "2026-12-10T13:00:00Z",
+          "slot_reason": "Hits the prime leisure window right after dinner prep when peak social media consumption begins to accelerate among gamers."
+        },
+        {
+          "drive_file_id": "1qDyS9AhoTcsjvhu9NAuuccDxP7wtjRMb",
+          "filename": "Copy of clip031_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "Pk_dOUpvR4g",
+          "title": "GTA 6 Gameplay Part 31: Spotting Delivery! \ud83c\udfae",
+          "scheduled_time_ist": "20:30",
+          "publish_at_utc": "2026-12-10T15:00:00Z",
+          "slot_reason": "Capitalizes on the peak night traffic slot where young adults and gamers actively consume entertainment content before winding down for the night."
+        }
+      ]
     }
   ]
 }
