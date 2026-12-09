@@ -504,6 +504,43 @@
           "slot_reason": "Capitalizes on the peak night traffic slot where young adults and gamers actively consume entertainment content before winding down for the night."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-10",
+      "weekday": "Thursday",
+      "day_strategy_justification": "Thursday represents the late workweek peak where gaming and entertainment content consumption increases as audiences seek pre-weekend relief. Unlike Monday commute rushes or weekend mid-day lulls, Thursday evening slots capture prime relaxing hours when users actively browse YouTube Shorts for quick gaming clips.",
+      "videos": [
+        {
+          "drive_file_id": "1u-8YNbOU_tGRuCRETq8aM9cIjYjXn0o6",
+          "filename": "Copy of clip032_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "ancb-N4f5eI",
+          "title": "Techno Gamerz: GTA 6 Gameplay #32",
+          "scheduled_time_ist": "13:00",
+          "publish_at_utc": "2026-12-10T07:30:00Z",
+          "slot_reason": "Captures the early afternoon lunch break and post-lunch relaxation browsing window for students and office workers."
+        },
+        {
+          "drive_file_id": "1Uro1nDRFHabSidJ3Piw_SmfBUk0dpePx",
+          "filename": "Copy of clip033_by vaultzet.shop.mp4",
+          "detected_game": "GTA 6",
+          "youtube_video_id": "ACbr-36D-EM",
+          "title": "GTA 6 Gameplay: Swamp Boat Mission Reactions!",
+          "scheduled_time_ist": "17:30",
+          "publish_at_utc": "2026-12-10T12:00:00Z",
+          "slot_reason": "Aligns with the late afternoon commute and end-of-workday transition when mobile device usage spikes."
+        },
+        {
+          "drive_file_id": "1mzrnJZwuSUWLFpgFbLjxfGQRDz03KZLr",
+          "filename": "Copy of clip034_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "Oi08kdopczM",
+          "title": "Techno Gamerz GTA 5 Gameplay Part 34 | Mission Sneak Peek",
+          "scheduled_time_ist": "20:30",
+          "publish_at_utc": "2026-12-10T15:00:00Z",
+          "slot_reason": "Targets the high-traffic prime-time evening entertainment window when leisure screen time is at its daily peak."
+        }
+      ]
     }
   ]
 }
