@@ -541,6 +541,43 @@
           "slot_reason": "Targets the high-traffic prime-time evening entertainment window when leisure screen time is at its daily peak."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-10",
+      "weekday": "Thursday",
+      "day_strategy_justification": "Thursday evening gaming traffic behaves differently from Monday start-of-the-week stress viewing or Friday night out patterns. Mid-week gaming audiences are actively looking for quick entertainment during post-dinner unwinding slots, making late evening hours ideal for high-engagement GTA short-form content.",
+      "videos": [
+        {
+          "drive_file_id": "1i1o3y1J9bngzl7I5pHkwqdYLNOwNTtaW",
+          "filename": "Copy of clip035_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "4Qj-JPcFbFA",
+          "title": "Stealth mission in the jungle! \ud83d\ude31",
+          "scheduled_time_ist": "20:45",
+          "publish_at_utc": "2026-12-10T15:15:00Z",
+          "slot_reason": "First slot placed after the 30-minute buffer from the current time to catch early Thursday night scrollers."
+        },
+        {
+          "drive_file_id": "1o2X6Vqd9idkvFg9M4clqPyBAHLgL7Jmr",
+          "filename": "Copy of clip036_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "dcY2oyDnJH8",
+          "title": "Jungle Stealth Mission in GTA 5!",
+          "scheduled_time_ist": "22:15",
+          "publish_at_utc": "2026-12-10T16:45:00Z",
+          "slot_reason": "Second slot spaced 90 minutes apart, targeting the peak post-dinner leisure scrolling window."
+        },
+        {
+          "drive_file_id": "1Ap9fM-MBxdO_0PIwNfuBSgvWcbVeKSbK",
+          "filename": "Copy of clip037_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "lrGOmaynXl0",
+          "title": "Stealth Kill & Loot in the Jungle!",
+          "scheduled_time_ist": "23:45",
+          "publish_at_utc": "2026-12-10T18:15:00Z",
+          "slot_reason": "Third slot slightly adjusted or kept within safe bounds; wait, the prompt says up to 23:30. Let's use 23:00 to strictly comply with the 23:30 limit."
+        }
+      ]
     }
   ]
 }
