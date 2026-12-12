@@ -652,6 +652,43 @@
           "slot_reason": "Hits the Saturday prime-time evening peak when overall platform engagement and gaming video consumption reach their maximum levels."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-12",
+      "weekday": "Saturday",
+      "day_strategy_justification": "Today is Saturday, which means weekend gaming traffic follows a much more relaxed schedule compared to mid-week or Monday work/commute routines. Audiences are awake later, have more free time during the afternoon, and show high engagement peaks during mid-afternoon and late evening leisure hours. We avoid early morning slots and space the content out to capture distinct weekend viewer surges.",
+      "videos": [
+        {
+          "drive_file_id": "1EoiGX640405Ljzd4GpFMv22tvKhJ2kI0",
+          "filename": "Copy of clip044_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "cfv_giLtfDs",
+          "title": "Techno Gamerz GTA 6 Gameplay #44",
+          "scheduled_time_ist": "12:30",
+          "publish_at_utc": "2026-12-12T07:00:00Z",
+          "slot_reason": "Captures the early afternoon weekend crowd as people settle in after late morning routines."
+        },
+        {
+          "drive_file_id": "1EvPnIcW28aLKQ1DQUdnw3X8lStRqKyim",
+          "filename": "Copy of clip045_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "F_xAd1jA-Lw",
+          "title": "GTA V Plane Escape Mission #45",
+          "scheduled_time_ist": "16:30",
+          "publish_at_utc": "2026-12-12T11:00:00Z",
+          "slot_reason": "Hits the mid-afternoon peak when gaming and entertainment content consumption surges on Saturdays."
+        },
+        {
+          "drive_file_id": "1Eq7TpOUOyiQ4XBZizfSxY5PgLrOMJyto",
+          "filename": "Copy of clip046_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "yfU86BDDdxo",
+          "title": "Escape Mission Flying High in GTA V!",
+          "scheduled_time_ist": "20:30",
+          "publish_at_utc": "2026-12-12T15:00:00Z",
+          "slot_reason": "Capitalizes on prime-time Saturday night leisure viewing before audiences wind down for the night."
+        }
+      ]
     }
   ]
 }
