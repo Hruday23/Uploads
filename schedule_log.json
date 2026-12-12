@@ -615,6 +615,43 @@
           "slot_reason": "Hits the prime Saturday night peak traffic window when gaming and entertainment content consumption reaches its maximum for the day."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-12",
+      "weekday": "Saturday",
+      "day_strategy_justification": "Since today is Saturday, audiences in India experience relaxed weekend schedules without standard morning work or school commutes. Traffic typically builds up after late morning, peaks significantly during the afternoon leisure hours, and reaches a massive surge during Saturday night prime-time entertainment hours when gaming content consumption is at its highest. Scheduling three distinct slots at 11:30, 15:30, and 19:30 captures these key weekend engagement windows while maintaining the required 90-minute separation and staying comfortably after the current time.",
+      "videos": [
+        {
+          "drive_file_id": "15QvjGotJdAvbLF2ayBsQk-JiQxc8DXmQ",
+          "filename": "Copy of clip041_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "EWmCAuvCa5s",
+          "title": "GTA 6 Gameplay Ep. 41: Surviving the Zombie Attack!",
+          "scheduled_time_ist": "11:30",
+          "publish_at_utc": "2026-12-12T06:00:00Z",
+          "slot_reason": "Captures late-morning weekend wake-up traffic as users casually browse social media before lunch."
+        },
+        {
+          "drive_file_id": "1W8Sk0PMe0wPdBHDNFDGfhgNX7HIrig3X",
+          "filename": "Copy of clip042_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "EG1SyElhmAs",
+          "title": "GTA 5 Gameplay: Dangerous Shootout & Escape! #42",
+          "scheduled_time_ist": "15:30",
+          "publish_at_utc": "2026-12-12T10:00:00Z",
+          "slot_reason": "Targets the peak afternoon leisure period when younger audiences and gamers are actively scrolling Shorts."
+        },
+        {
+          "drive_file_id": "1B476GVfs1UP4f88c5wAQ7YudoLEKyqtR",
+          "filename": "Copy of clip043_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "0GuVS96HPMU",
+          "title": "Stealth Mission & Intense Shootout in GTA 5!",
+          "scheduled_time_ist": "19:30",
+          "publish_at_utc": "2026-12-12T14:00:00Z",
+          "slot_reason": "Hits the Saturday prime-time evening peak when overall platform engagement and gaming video consumption reach their maximum levels."
+        }
+      ]
     }
   ]
 }
