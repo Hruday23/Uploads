@@ -578,6 +578,43 @@
           "slot_reason": "Third slot slightly adjusted or kept within safe bounds; wait, the prompt says up to 23:30. Let's use 23:00 to strictly comply with the 23:30 limit."
         }
       ]
+    },
+    {
+      "date_ist": "2026-12-12",
+      "weekday": "Saturday",
+      "day_strategy_justification": "Since today is Saturday, audiences enjoy relaxed morning starts, mid-afternoon leisure browsing, and high late-night engagement due to the weekend. Unlike Monday work and commute routines or structured mid-week schedules, Saturday allows for more distributed gaming content consumption across the entire day with peak spikes in the afternoon and late evening.",
+      "videos": [
+        {
+          "drive_file_id": "13l6LTPQBjkHm1M7FfFnSroWux-oh94wg",
+          "filename": "Copy of clip038_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "YDbf0HSXbJw",
+          "title": "Techno Gamerz GTA 6 Gameplay #38",
+          "scheduled_time_ist": "11:00",
+          "publish_at_utc": "2026-12-12T05:30:00Z",
+          "slot_reason": "Captures late Saturday morning viewers who are waking up slowly and checking their feeds before weekend plans or chores."
+        },
+        {
+          "drive_file_id": "1lhIv_y3e6O4Z0P1I58un2Fsw6_Q-VEFX",
+          "filename": "Copy of clip039_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "7ovZKSKjbhU",
+          "title": "GTA 5 mein tiger ka shikaar! \ud83d\udc2f\ud83d\udd25",
+          "scheduled_time_ist": "15:30",
+          "publish_at_utc": "2026-12-12T10:00:00Z",
+          "slot_reason": "Targets the mid-afternoon downtime when users take a break during weekend leisure activities or gaming sessions."
+        },
+        {
+          "drive_file_id": "1X9cjAxqyaKlEKoKgfHPa0fCweEubWsKd",
+          "filename": "Copy of clip040_by vaultzet.shop.mp4",
+          "detected_game": "GTA 5",
+          "youtube_video_id": "5S2mFP4wuUg",
+          "title": "GTA 6 Gameplay Part 40 | Stealth Rescue Mission!",
+          "scheduled_time_ist": "20:30",
+          "publish_at_utc": "2026-12-12T15:00:00Z",
+          "slot_reason": "Hits the prime Saturday night peak traffic window when gaming and entertainment content consumption reaches its maximum for the day."
+        }
+      ]
     }
   ]
 }
